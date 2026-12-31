@@ -1,0 +1,35 @@
+{
+  "name": "daecheong-debris",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "phone": "node scripts/serve.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "github": "node scripts/github.mjs",
+    "lint": "eslint",
+    "test": "node lib/sim.test.mjs",
+    "check": "node lib/sim.test.mjs && tsc --noEmit && eslint && next build"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "pretendard": "1.3.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "typescript": "^5"
+  },
+  "type": "module"
+}

@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.data
+.tools
+배포 주소.txt
+.railway
+
+# 처음 기획 때의 문서. 지금 앱과 내용이 달라서 올리지 않는다
+/CLAUDE.md
+/docs/PLAN.md
+/docs/PROMPTS.md
+/docs/images/home.jpg
+/docs/images/approve.jpg
+/docs/images/running.jpg
